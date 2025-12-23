@@ -1,0 +1,241 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logoImage {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.3s ease;
+}
+
+.logoImage:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.brandName {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a4d2e;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: color 0.3s ease;
+}
+
+.logo:hover .brandName {
+    color: #16a34a;
+}
+
+.menuToggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    z-index: 1001;
+}
+
+.menuToggle span {
+    width: 25px;
+    height: 3px;
+    background: #1a4d2e;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.nav {
+    display: flex;
+}
+
+.navList {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.navList li a {
+    text-decoration: none;
+    color: #1a4d2e;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    position: relative;
+    padding: 0.5rem 0;
+    transition: color 0.3s ease;
+}
+
+.navList li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #1a4d2e 0%, #16a34a 100%);
+    transition: width 0.3s ease;
+}
+
+.navList li a:hover {
+    color: #16a34a;
+}
+
+.navList li a:hover::after {
+    width: 100%;
+}
+
+/* CTA Button - RESERVAR AHORA */
+.ctaButton {
+    background: linear-gradient(135deg, #16a34a 0%, #0d9488 100%);
+    color: white !important;
+    padding: 0.7rem 1.5rem !important;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(22, 163, 74, 0.3);
+}
+
+.ctaButton::after {
+    display: none;
+}
+
+.ctaButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(22, 163, 74, 0.4);
+    background: linear-gradient(135deg, #0d9488 0%, #16a34a 100%);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .navList {
+        gap: 1.5rem;
+    }
+
+    .navList li a {
+        font-size: 0.85rem;
+    }
+
+    .ctaButton {
+        padding: 0.6rem 1.2rem !important;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem 1.5rem;
+    }
+
+    .brandName {
+        font-size: 1.2rem;
+    }
+
+    .logoImage {
+        width: 40px;
+        height: 40px;
+    }
+
+    .menuToggle {
+        display: flex;
+    }
+
+    .nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 75%;
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        transition: right 0.3s ease;
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .navOpen {
+        right: 0;
+    }
+
+    .navList {
+        flex-direction: column;
+        gap: 0;
+        padding: 6rem 2rem 2rem;
+        align-items: flex-start;
+    }
+
+    .navList li {
+        width: 100%;
+        border-bottom: 1px solid rgba(26, 77, 46, 0.1);
+    }
+
+    .navList li a {
+        display: block;
+        padding: 1.2rem 0;
+        font-size: 1rem;
+    }
+
+    .navList li a::after {
+        display: none;
+    }
+
+    .ctaButton {
+        margin-top: 1rem;
+        text-align: center;
+        padding: 1rem 2rem !important;
+        font-size: 1rem;
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brandName {
+        font-size: 1rem;
+    }
+
+    .logoImage {
+        width: 35px;
+        height: 35px;
+    }
+
+    .container {
+        padding: 0.8rem 1rem;
+    }
+
+    .nav {
+        width: 85%;
+    }
+}

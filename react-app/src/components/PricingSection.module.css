@@ -1,0 +1,192 @@
+.pricingSection {
+    padding: 6rem 2rem;
+    background: #f8f9fa;
+}
+
+.sectionHeader {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.sectionTitle {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+}
+
+.sectionDescription {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.pricingContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.pricingCard {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.pricingCard.featured {
+    border: 3px solid #16a34a;
+}
+
+.pricingBadge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.pricingIcon {
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #16a34a 0%, #0d9488 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 900;
+}
+
+.pricingTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    color: #1a1a1a;
+    margin-bottom: 1.5rem;
+}
+
+.pricingAmount {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.currency {
+    font-size: 1.5rem;
+    color: #666;
+    vertical-align: super;
+}
+
+.price {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #16a34a;
+}
+
+.period {
+    display: block;
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.pricingFeatures {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.pricingFeatures li {
+    padding: 0.75rem 0;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.pricingNote {
+    background: #fff3e0;
+    padding: 1rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.pricingExtras {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.extrasTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.extrasGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.extraItem {
+    text-align: center;
+}
+
+.extraIcon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 900;
+}
+
+.extraItem h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+.extraItem p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+@media (max-width: 968px) {
+    .pricingContainer {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .pricingSection {
+        padding: 4rem 1rem;
+    }
+
+    .pricingCard {
+        padding: 2rem 1.5rem;
+    }
+
+    .extrasGrid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}

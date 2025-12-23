@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuatri Pachacámac | Aventura en Cuatrimotos</title>
+    <meta name="description"
+        content="Vive la mejor experiencia en cuatrimotos en Pachacámac. Rutas emocionantes, equipos de primera y guías expertos.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Aventura Extrema en Cuatrimotos</h1>
+            <p class="hero-subtitle">Descubre los mejores paisajes de Pachacámac con adrenalina pura</p>
+            <div class="hero-features">
+                <div class="hero-feature">Rutas Guiadas</div>
+                <div class="hero-feature">Equipos Profesionales</div>
+                <div class="hero-feature">Seguridad Garantizada</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROUTES SHOWCASE SECTION -->
+    <section class="routes-section">
+        <div class="section-header">
+            <h2 class="section-title">Nuestras Rutas</h2>
+            <p class="section-description">Elige la aventura perfecta para ti. Desde recorridos tranquilos hasta
+                desafíos extremos.</p>
+        </div>
+
+        <div class="routes-grid">
+            <!-- Route 1: Clásica -->
+            <div class="route-card">
+                <div class="route-image">
+                    <span class="route-badge">Principiante</span>
+                    <!-- ADD YOUR IMAGE: Create an 'images' folder and add route-clasica.jpg -->
+                </div>
+                <div class="route-content">
+                    <h3 class="route-title">Ruta Clásica</h3>
+                    <p class="route-description">Perfecta para principiantes. Recorre caminos seguros con vistas
+                        espectaculares del valle de Pachacámac.</p>
+                    <div class="route-details">
+                        <span class="route-detail">3 horas</span>
+                        <span class="route-detail">Nivel Fácil</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Route 2: Aventura -->
+            <div class="route-card">
+                <div class="route-image">
+                    <span class="route-badge">Intermedio</span>
+                    <!-- ADD YOUR IMAGE: route-aventura.jpg -->
+                </div>
+                <div class="route-content">
+                    <h3 class="route-title">Ruta Aventura</h3>
+                    <p class="route-description">Para los que buscan más emoción. Terrenos variados con subidas, bajadas
+                        y paisajes increíbles.</p>
+                    <div class="route-details">
+                        <span class="route-detail">4 horas</span>
+                        <span class="route-detail">Nivel Medio</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Route 3: Extrema -->
+            <div class="route-card">
+                <div class="route-image">
+                    <span class="route-badge">Avanzado</span>
+                    <!-- ADD YOUR IMAGE: route-extrema.jpg -->
+                </div>
+                <div class="route-content">
+                    <h3 class="route-title">Ruta Extrema</h3>
+                    <p class="route-description">¡Adrenalina al máximo! Desafía los terrenos más difíciles y vive una
+                        experiencia inolvidable.</p>
+                    <div class="route-details">
+                        <span class="route-detail">5 horas</span>
+                        <span class="route-detail">Nivel Difícil</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESERVATION FORM SECTION -->
+    <section class="reservation-section">
+        <div class="section-header">
+            <h2 class="section-title">Reserva tu Aventura</h2>
+            <p class="section-description">Completa el formulario y asegura tu lugar en la mejor experiencia en
+                cuatrimotos.</p>
+        </div>
+
+        <div class="form-container">
+            <form id="formReserva">
+                <div class="form-group">
+                    <label for="ruta">Ruta</label>
+                    <select id="ruta" required>
+                        <option value="">Seleccione una ruta</option>
+                        <option value="1">Ruta Clásica</option>
+                        <option value="2">Ruta Aventura</option>
+                        <option value="3">Ruta Extrema</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="grupo">Horario</label>
+                    <select id="grupo" required>
+                        <option value="">Seleccione horario</option>
+                        <option value="1">Mañana (09:00 - 12:00)</option>
+                        <option value="2">Mañana / Tarde (12:00 - 15:00)</option>
+                        <option value="3">Tarde / Noche (15:00 - 18:00)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="cuatrimotos">Cuatrimotos</label>
+                    <input type="number" id="cuatrimotos" min="1" max="10" placeholder="Cantidad de cuatrimotos"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="personas">Personas</label>
+                    <input type="number" id="personas" min="1" max="20" placeholder="Número de personas" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" placeholder="+51 999 999 999" required>
+                </div>
+
+                <button type="submit">🏍️ Reservar Ahora</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section">
+        <div class="section-header">
+            <h2 class="section-title">Precios</h2>
+            <p class="section-description">Tarifas transparentes y competitivas para tu aventura en cuatrimoto</p>
+        </div>
+
+        <div class="pricing-container">
+            <div class="pricing-card featured">
+                <div class="pricing-badge">Mejor Precio</div>
+                <div class="pricing-icon">🏍️</div>
+                <h3 class="pricing-title">Cuatrimoto por Ruta</h3>
+                <div class="pricing-amount">
+                    <span class="currency">S/</span>
+                    <span class="price">85</span>
+                    <span class="period">por ruta</span>
+                </div>
+                <ul class="pricing-features">
+                    <li>✓ Equipo de protección completo</li>
+                    <li>✓ Guía profesional incluido</li>
+                    <li>✓ Seguro de accidentes</li>
+                    <li>✓ Briefing de seguridad</li>
+                    <li>✓ Todas las rutas disponibles</li>
+                    <li>✓ Fotos de recuerdo</li>
+                </ul>
+                <div class="pricing-note">
+                    <strong>Nota:</strong> Precio por cuatrimoto, no por persona. Cada cuatrimoto puede llevar hasta 2
+                    personas.
+                </div>
+            </div>
+
+            <div class="pricing-extras">
+                <h3 class="extras-title">Información Adicional</h3>
+                <div class="extras-grid">
+                    <div class="extra-item">
+                        <div class="extra-icon">👥</div>
+                        <h4>Grupos</h4>
+                        <p>Descuentos especiales para grupos de 5+ cuatrimotos</p>
+                    </div>
+                    <div class="extra-item">
+                        <div class="extra-icon">🎉</div>
+                        <h4>Eventos</h4>
+                        <p>Paquetes personalizados para cumpleaños y celebraciones</p>
+                    </div>
+                    <div class="extra-item">
+                        <div class="extra-icon">🏢</div>
+                        <h4>Corporativo</h4>
+                        <p>Team building y eventos empresariales</p>
+                    </div>
+                    <div class="extra-item">
+                        <div class="extra-icon">💳</div>
+                        <h4>Pago</h4>
+                        <p>Efectivo, transferencia o tarjeta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section class="about-section">
+        <div class="section-header">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <p class="section-description">Conoce la historia detrás de la mejor experiencia en cuatrimotos de Lima</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3 class="about-subtitle">Nuestra Historia</h3>
+                <p>
+                    Desde 2015, <strong>Cuatri Pachacamac</strong> ha sido el destino preferido para los amantes de la
+                    aventura y la adrenalina en Lima. Nacimos con la visión de ofrecer experiencias únicas en
+                    cuatrimoto,
+                    combinando la emoción del deporte extremo con la seguridad y profesionalismo que nuestros clientes
+                    merecen.
+                </p>
+                <p>
+                    Ubicados en el corazón de Pachacamac, contamos con más de <strong>50 hectáreas</strong> de terreno
+                    especialmente diseñado para rutas de todos los niveles. Nuestro equipo está conformado por guías
+                    certificados con años de experiencia, quienes conocen cada rincón del valle y están comprometidos
+                    con brindarte la mejor experiencia posible.
+                </p>
+                <p>
+                    Con más de <strong>10,000 aventureros satisfechos</strong>, nos enorgullece ser líderes en turismo
+                    de aventura en la zona sur de Lima. Cada cuatrimoto de nuestra flota recibe mantenimiento constante
+                    y todos nuestros equipos de protección cumplen con los más altos estándares de seguridad.
+                </p>
+            </div>
+
+            <div class="about-stats">
+                <div class="stat-card">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Años de Experiencia</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Clientes Felices</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Hectáreas de Terreno</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Seguridad Garantizada</div>
+                </div>
+            </div>
+
+            <div class="about-mission">
+                <div class="mission-card">
+                    <div class="mission-icon">🎯</div>
+                    <h4>Nuestra Misión</h4>
+                    <p>Brindar experiencias de aventura inolvidables, priorizando la seguridad y satisfacción de
+                        nuestros clientes.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">👁️</div>
+                    <h4>Nuestra Visión</h4>
+                    <p>Ser el referente #1 en turismo de aventura en cuatrimotos en todo el Perú.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">💎</div>
+                    <h4>Nuestros Valores</h4>
+                    <p>Seguridad, profesionalismo, pasión por la aventura y compromiso con la excelencia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section">
+        <div class="section-header">
+            <h2 class="section-title">¿Por Qué Elegirnos?</h2>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🏍️</div>
+                <h3 class="feature-title">Equipos de Primera</h3>
+                <p class="feature-description">Cuatrimotos modernas y bien mantenidas para tu seguridad y comodidad.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">👨‍🏫</div>
+                <h3 class="feature-title">Guías Expertos</h3>
+                <p class="feature-description">Personal capacitado que conoce cada rincón de Pachacámac.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3 class="feature-title">Seguridad Total</h3>
+                <p class="feature-description">Equipos de protección completos y seguros en todas las rutas.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3 class="feature-title">Momentos Únicos</h3>
+                <p class="feature-description">Paisajes increíbles y recuerdos que durarán para siempre.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section class="location-section">
+        <div class="section-header">
+            <h2 class="section-title">¿Cómo Llegar?</h2>
+            <p class="section-description">Encuentra la mejor ruta para llegar a Cuatri Pachacámac</p>
+        </div>
+
+        <div class="location-content">
+            <div class="video-container">
+                <video controls poster="imagenes/cuatri_fondo.jpg">
+                    <source src="video/¡Así llegas a Cuatri Pachacamac! 🚗💨 🏁.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.8!2d-76.9!3d-12.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDEyJzAwLjAiUyA3NsKwNTQnMDAuMCJX!5e0!3m2!1ses!2spe!4v1234567890"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="location-info">
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h3>Dirección</h3>
+                <p>Pachacámac, Lima - Perú</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">🚗</div>
+                <h3>Tiempo de Viaje</h3>
+                <p>Desde Lima Centro: ~45 min</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">🅿️</div>
+                <h3>Estacionamiento</h3>
+                <p>Amplio y gratuito</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Cuatri Pachacámac</h3>
+                <p>La mejor experiencia en cuatrimotos en Lima. Aventura, seguridad y diversión garantizada.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100064567997098&locale=es_LA" target="_blank"
+                        class="social-link" title="Facebook">📘</a>
+                    <a href="https://www.instagram.com/cuatripachacamac/" target="_blank" class="social-link"
+                        title="Instagram">📷</a>
+                    <a href="https://www.tiktok.com/@cuatripachacamac" target="_blank" class="social-link"
+                        title="TikTok">🎵</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📍 Pachacámac, Lima - Perú</p>
+                <p>📞 +51 999 999 999</p>
+                <p>✉️ info@cuatripachacamac.com</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Horarios</h3>
+                <p>Lunes a Domingo</p>
+                <p>09:00 AM - 06:00 PM</p>
+                <p>Reservas 24/7 online</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Enlaces</h3>
+                <p><a href="#rutas">Nuestras Rutas</a></p>
+                <p><a href="#reservas">Reservar</a></p>
+                <p><a href="#galeria">Galería</a></p>
+                <p><a href="#contacto">Contacto</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cuatri Pachacámac. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/reservas.js"></script>
+</body>
+
+</html>

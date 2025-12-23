@@ -1,0 +1,119 @@
+.reservationSection {
+    padding: 6rem 2rem;
+    background: white;
+}
+
+.sectionHeader {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.sectionTitle {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+}
+
+.sectionDescription {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.formContainer {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 3rem;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(22, 163, 74, 0.15);
+}
+
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 0.95rem;
+}
+
+.formGroup input,
+.formGroup select {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+    outline: none;
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+.formGroup input::placeholder {
+    color: #999;
+}
+
+.formContainer button {
+    width: 100%;
+    padding: 1.3rem;
+    background: linear-gradient(135deg, #16a34a 0%, #0d9488 100%);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    margin-top: 1rem;
+    box-shadow: 0 8px 24px rgba(22, 163, 74, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.formContainer button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(22, 163, 74, 0.4);
+}
+
+.formContainer button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.formContainer button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .reservationSection {
+        padding: 4rem 1rem;
+    }
+
+    .formContainer {
+        padding: 2rem 1.5rem;
+    }
+
+    .formGroup input,
+    .formGroup select {
+        padding: 0.875rem;
+    }
+
+    .formContainer button {
+        padding: 1rem;
+        font-size: 1rem;
+    }
+}

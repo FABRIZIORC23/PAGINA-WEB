@@ -1,0 +1,133 @@
+.routesSection {
+    padding: 6rem 2rem;
+    background: #f8f9fa;
+}
+
+.sectionHeader {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.sectionTitle {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+    position: relative;
+    display: inline-block;
+}
+
+.sectionTitle::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #16a34a 0%, #0d9488 100%);
+    border-radius: 2px;
+}
+
+.sectionDescription {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.routesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.routeCard {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(22, 163, 74, 0.1);
+}
+
+.routeCard:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 60px rgba(22, 163, 74, 0.2);
+    border-color: rgba(22, 163, 74, 0.3);
+}
+
+.routeImage {
+    height: 250px;
+    background: linear-gradient(135deg, #16a34a 0%, #0d9488 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.routeBadge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.95);
+    color: #16a34a;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.routeContent {
+    padding: 2rem;
+}
+
+.routeTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+}
+
+.routeDescription {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.routeDetails {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.routeDetail {
+    background: #fff7ed;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #f97316;
+}
+
+@media (max-width: 768px) {
+    .routesSection {
+        padding: 4rem 1rem;
+    }
+
+    .routesGrid {
+        gap: 1.5rem;
+    }
+
+    .routeImage {
+        height: 200px;
+    }
+
+    .routeContent {
+        padding: 1.5rem;
+    }
+}
